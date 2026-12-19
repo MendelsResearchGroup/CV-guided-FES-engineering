@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "Please cite the published JCIM article for the analysis and simulation inputs. Include the commit used for your analysis."
+type: software
+title: "CV-guided free-energy surface engineering of Chignolin"
+authors:
+  - name: Mendels Research Group
+    website: "https://mendelsgroup.net.technion.ac.il/"
+repository-code: "https://github.com/MendelsResearchGroup/CV-guided-FES-engineering"
+abstract: "Simulation inputs, example data and analysis scripts for studying changes in the equilibrium stability of CLN025 mutants using harmonic linear discriminant analysis."
+keywords:
+  - Chignolin
+  - CLN025
+  - folding stability
+  - melting temperature
+  - collective variables
+  - molecular dynamics
+  - HLDA
+  - CV-FEST
+preferred-citation:
+  type: article
+  title: "Collective Variable-Guided Engineering of the Free-Energy Surface of a Small Peptide"
+  authors:
+    - family-names: Medaparambath
+      given-names: Muralika
+      orcid: "https://orcid.org/0009-0000-7014-696X"
+    - family-names: Zhilkin
+      given-names: Alexander
+      orcid: "https://orcid.org/0009-0002-7205-1387"
+    - family-names: Mendels
+      given-names: Dan
+      orcid: "https://orcid.org/0000-0002-2408-3133"
+  journal: Journal of Chemical Information and Modeling
+  year: 2026
+  volume: 66
+  issue: 14
+  start: 8465
+  end: 8473
+  doi: "10.1021/acs.jcim.6c00674"
+  url: "https://doi.org/10.1021/acs.jcim.6c00674"

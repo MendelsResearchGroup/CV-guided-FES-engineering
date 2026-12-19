@@ -2,7 +2,9 @@
 
 This repository contains analysis scripts, example data, and simulation input files used in the study:
 
-**“[Collective Variable-Guided Engineering of the Free-Energy Surface of a Small Peptide](https://arxiv.org/abs/2602.19906)”**
+Muralika Medaparambath, Alexander Zhilkin and Dan Mendels. **[Collective Variable-Guided Engineering of the Free-Energy Surface of a Small Peptide](https://doi.org/10.1021/acs.jcim.6c00674)**. *Journal of Chemical Information and Modeling* **66** (14), 8465–8473 (2026).
+
+[Open full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC13418176/) · [arXiv preprint](https://arxiv.org/abs/2602.19906) · [Citation metadata](CITATION.cff)
 
 The code reproduces the HLDA analysis, threshold scanning, and figure generation reported in the manuscript.
 
