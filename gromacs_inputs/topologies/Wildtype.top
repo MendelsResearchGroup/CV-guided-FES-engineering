@@ -1,24 +1,7 @@
-;
-;	File 'topol.top' was generated
-;	By user: muralika.m (21947)
-;	On host: zeus
-;	At date: Thu Jan 23 15:26:12 2025
-;
-;	This is a standalone topology file
-;
-;	Created by:
-;	                    :-) GROMACS - gmx pdb2gmx, 2019.6 (-:
-;	
-;	Executable:   /home/muralika.m/.conda/envs/muralika/bin/gmx_mpi
-;	Data prefix:  /home/muralika.m/.conda/envs/muralika
-;	Working dir:  /rg/mendels_prj/muralika.m/ub/WT
-;	Command line:
-;	  gmx_mpi pdb2gmx -f YYDPETGTWY.pdb -o processed_structure.gro -p topol.top
-;	Force field was read from the standard GROMACS share directory.
-;
+; CLN025 wild type (YYDPETGTWY), CHARMM22* / TIP3P
+; Generated with GROMACS 2019.6 pdb2gmx.
 
-; Include forcefield parameters
-#include "charmm27.ff/forcefield.itp"
+#include "charmm22star.ff/forcefield.itp"
 
 [ moleculetype ]
 ; Name            nrexcl
@@ -27,7 +10,7 @@ Protein_chain_A     3
 [ atoms ]
 ;   nr       type  resnr residue  atom   cgnr     charge       mass  typeB    chargeB      massB
 ; residue   0 TYR rtp TYR  q +1.0
-     1        NH3      0    TYR      N      1       -0.3     14.007
+     1        NH3      0    TYR      N      1       -0.3    14.0027
      2         HC      0    TYR     H1      2       0.33      1.008
      3         HC      0    TYR     H2      3       0.33      1.008
      4         HC      0    TYR     H3      4       0.33      1.008
@@ -78,11 +61,11 @@ Protein_chain_A     3
     47        CT1      2    ASP     CA     47       0.07     12.011
     48         HB      2    ASP     HA     48       0.09      1.008
     49        CT2      2    ASP     CB     49      -0.28     12.011
-    50         HA      2    ASP    HB1     50       0.09      1.008
-    51         HA      2    ASP    HB2     51       0.09      1.008
-    52         CC      2    ASP     CG     52       0.62     12.011
-    53         OC      2    ASP    OD1     53      -0.76     15.999
-    54         OC      2    ASP    OD2     54      -0.76     15.999
+    50         HA      2    ASP    HB1     50       0.05      1.008
+    51         HA      2    ASP    HB2     51       0.05      1.008
+    52         CC      2    ASP     CG     52       0.56     12.011
+    53         OC      2    ASP    OD1     53      -0.69     15.999
+    54         OC      2    ASP    OD2     54      -0.69     15.999
     55          C      2    ASP      C     55       0.51     12.011
     56          O      2    ASP      O     56      -0.51     15.999   ; qtot 0
 ; residue   3 PRO rtp PRO  q  0.0
@@ -109,11 +92,11 @@ Protein_chain_A     3
     76         HA      4    GLU    HB1     76       0.09      1.008
     77         HA      4    GLU    HB2     77       0.09      1.008
     78        CT2      4    GLU     CG     78      -0.28     12.011
-    79         HA      4    GLU    HG1     79       0.09      1.008
-    80         HA      4    GLU    HG2     80       0.09      1.008
-    81         CC      4    GLU     CD     81       0.62     12.011
-    82         OC      4    GLU    OE1     82      -0.76     15.999
-    83         OC      4    GLU    OE2     83      -0.76     15.999
+    79         HA      4    GLU    HG1     79       0.05      1.008
+    80         HA      4    GLU    HG2     80       0.05      1.008
+    81         CC      4    GLU     CD     81       0.56     12.011
+    82         OC      4    GLU    OE1     82      -0.69     15.999
+    83         OC      4    GLU    OE2     83      -0.69     15.999
     84          C      4    GLU      C     84       0.51     12.011
     85          O      4    GLU      O     85      -0.51     15.999   ; qtot -1
 ; residue   5 THR rtp THR  q  0.0
@@ -1591,22 +1574,16 @@ Protein_chain_A     3
 
 [ cmap ]
 ;  ai    aj    ak    al    am funct
-   22    24    26    43    45     1 
-   43    45    47    55    57     1 
    55    57    61    69    71     1 
-   69    71    73    84    86     1 
-   84    86    88    98   100     1 
    98   100   102   105   107     1 
-  105   107   109   119   121     1 
-  119   121   123   143   145     1 
 
 ; Include Position restraint file
 #ifdef POSRES
-#include "posre.itp"
+#include "Wildtype.itp"
 #endif
 
 ; Include water topology
-#include "charmm27.ff/tip3p.itp"
+#include "charmm22star.ff/tip3p.itp"
 
 #ifdef POSRES_WATER
 ; Position restraint for each water oxygen
@@ -1616,7 +1593,7 @@ Protein_chain_A     3
 #endif
 
 ; Include topology for ions
-#include "charmm27.ff/ions.itp"
+#include "charmm22star.ff/ions.itp"
 
 [ system ]
 ; Name
@@ -1625,5 +1602,5 @@ Protein in water
 [ molecules ]
 ; Compound        #mols
 Protein_chain_A     1
-SOL         1642
+SOL         1807
 NA               2
